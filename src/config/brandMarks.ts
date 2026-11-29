@@ -17,6 +17,7 @@ export const brandMarkBySlug: Record<string, string> = {
   'function-coloring': '#C27736',
   'voronoi-photo-art': '#A8AB90',
   'akiyasurvival': '#000000',
+  'hum-guesser': '#063275',
 };
 
 export const defaultBrandMark = brandMarkBySlug['time-capsule-quiz'] ?? '#D85A3A';
