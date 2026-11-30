@@ -1,5 +1,6 @@
 ---
 import SiteName from './SiteName.astro';
+import SocialLinks from './SocialLinks.astro';
 import {
   t,
   localizedPath,
@@ -46,6 +47,7 @@ const links = [
           </a>
         ))
       }
+      <SocialLinks class="social-links--header" />
       <details class="lang-switch">
         <summary class="lang-switch-summary" aria-label="Language">
           <svg class="lang-globe" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">

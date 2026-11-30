@@ -552,6 +552,37 @@ p {
   text-decoration: none;
 }
 
+.social-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  color: var(--ink-soft);
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.social-links--header {
+  margin-left: 0.15rem;
+}
+
+.social-links--footer .social-link {
+  width: 1.55rem;
+  height: 1.55rem;
+}
+
 .fade-in {
   animation: fade-up 0.7s ease both;
 }
