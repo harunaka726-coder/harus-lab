@@ -18,6 +18,7 @@ export const brandMarkBySlug: Record<string, string> = {
   'voronoi-photo-art': '#A8AB90',
   'akiyasurvival': '#000000',
   'hum-guesser': '#063275',
+  'sliceit': '#FE6C17',
 };
 
 export const defaultBrandMark = brandMarkBySlug['time-capsule-quiz'] ?? '#D85A3A';
