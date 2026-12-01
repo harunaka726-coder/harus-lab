@@ -19,6 +19,7 @@ export const brandMarkBySlug: Record<string, string> = {
   'akiyasurvival': '#000000',
   'hum-guesser': '#063275',
   'sliceit': '#FE6C17',
+  topoguesser: '#1C4120',
 };
 
 export const defaultBrandMark = brandMarkBySlug['time-capsule-quiz'] ?? '#D85A3A';

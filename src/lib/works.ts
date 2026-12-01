@@ -38,7 +38,7 @@ export function workIcon(work: Work) {
   return src;
 }
 
-const SHOT_SKIP = /feature|header|search|icon|preview-|_raw-|aab$|apk$/i;
+const SHOT_SKIP = /feature|header|search|icon|preview-|_raw-|aab$|apk$|フィーチャー|グラフィック|copy\.txt|\.txt$/i;
 
 function listShotFiles(dir: string): string[] {
   if (!fs.existsSync(dir)) return [];

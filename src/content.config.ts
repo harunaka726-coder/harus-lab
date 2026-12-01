@@ -48,6 +48,8 @@ const works = defineCollection({
     appStore: z.string().url().optional(),
     playStore: z.string().url().optional(),
     webUrl: z.string().url().optional(),
+    /** When true, detail-page shots link to webUrl (e.g. feature graphic for web-only works). */
+    linkShotsToWeb: z.boolean().default(false),
     contentEn: z.string().optional(),
     contentEs: z.string().optional(),
     contentZh: z.string().optional(),
