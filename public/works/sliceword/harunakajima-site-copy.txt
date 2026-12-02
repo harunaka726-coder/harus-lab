@@ -1,0 +1,48 @@
+SliceWord — copy for https://harunakajima.com/
+(JA / EN / ES / ZH)
+https://sliceword.harunakajima.com/
+================================================
+
+
+------------------------------------------------------------
+日本語 (Japanese)
+------------------------------------------------------------
+
+【短い説明】
+真上から輪切りにした断面図を手がかりに、隠れた英単語を当てる推理パズル。
+
+【詳細な説明】
+SliceWord（スライスワード）は、英単語を真上から輪切りにした断面図だけを頼りに、元の単語を当てるブラウザゲームです。スライダーや画面右の縦バーをドラッグして断面の位置を動かすと、その高さで切った文字の断面が黒いバーとして現れます。オートスキャンを使えば、上から下まで自動で走査できます（0.5倍速／等速）。解答すると、位置が合っている文字は枠が埋まり、単語に含まれるが位置が違う文字はオレンジで表示されるヒント付き。正解またはギブアップで、答えの文字が断面のすぐ下に現れ、かかった秒数とトライ数が表示されます。問題は Easy・Normal・Hard のランダム出題（日常語を中心に、各難易度で約200語）と、好きな単語を出題できるカスタム問題から選べます。問題のシェアでは、真ん中の輪切り画像と挑戦リンクを送れ、結果も画像でシェアできます。アルファベット表、大文字／小文字の切り替え、効果音（初期はオフ）、日本語・英語・スペイン語・中国語の4言語表示に対応。スマホではホーム画面に追加してアプリのように遊べます。登録不要。
+
+
+------------------------------------------------------------
+English
+------------------------------------------------------------
+
+【Short description】
+A word puzzle: guess the hidden English word from its top-down cross-section.
+
+【Detailed description】
+SliceWord is a browser game where you identify an English word using only a cross-section sliced from above. Drag the slider or the vertical bar on the right to move the slicing position, and the letters cut at that height appear as black bars. Auto scan can sweep the word from top to bottom for you (0.5× or normal speed). When you submit a wrong guess, letters in the correct position fill their slots, and letters that are in the word but in the wrong place appear as orange hints. When you solve it or give up, the answer appears right below the cross-section, along with your time in seconds and the number of tries. Choose random puzzles at Easy, Normal or Hard (about 200 mostly everyday words per level), or set your own word as a custom puzzle. Sharing a puzzle sends an image of its exact middle slice with a challenge link, and you can share your result as an image too. Also includes an alphabet chart, an uppercase/lowercase toggle, sound effects (off by default), and four display languages: Japanese, English, Spanish and Chinese. On phones you can add it to your home screen and play like an app. No sign-up required.
+
+
+------------------------------------------------------------
+Español (Spanish)
+------------------------------------------------------------
+
+【Descripción breve】
+Un juego de palabras: adivina la palabra inglesa oculta a partir de su corte transversal visto desde arriba.
+
+【Descripción detallada】
+SliceWord es un juego de navegador en el que identificas una palabra en inglés usando solo un corte transversal visto desde arriba. Arrastra el deslizador o la barra vertical de la derecha para mover la posición del corte, y las letras cortadas a esa altura aparecen como barras negras. El escaneo automático recorre la palabra de arriba abajo por ti (velocidad 0,5× o normal). Si te equivocas, las letras en la posición correcta rellenan su casilla y las letras que están en la palabra pero en otro lugar aparecen en naranja como pista. Al acertar o rendirte, la respuesta aparece justo debajo del corte, junto con tu tiempo en segundos y el número de intentos. Elige puzles aleatorios en Fácil, Normal o Difícil (unas 200 palabras, en su mayoría cotidianas, por nivel) o crea el tuyo con una palabra personalizada. Al compartir un puzle se envía una imagen de su corte exacto del medio con un enlace de desafío, y también puedes compartir tu resultado como imagen. Incluye tabla del alfabeto, cambio entre mayúsculas y minúsculas, efectos de sonido (desactivados por defecto) y cuatro idiomas: japonés, inglés, español y chino. En el móvil puedes añadirlo a la pantalla de inicio y jugar como una app. No requiere registro.
+
+
+------------------------------------------------------------
+中文 (Chinese)
+------------------------------------------------------------
+
+【简短说明】
+一款文字推理游戏：根据从正上方切开的截面，猜出隐藏的英文单词。
+
+【详细说明】
+SliceWord 是一款浏览器游戏：你只能根据从正上方切开的截面，猜出原来的英文单词。拖动滑块或右侧的竖向滑杆来移动切片位置，在该高度被切开的字母截面会以黑色条块显示。使用自动扫描，可以从上到下自动扫描整个单词（0.5 倍速／正常速度）。答错后会给出提示：位置正确的字母会填入对应的格子，单词中包含但位置不对的字母则以橙色显示。答对或放弃后，答案会出现在截面的正下方，并显示所用秒数和尝试次数。题目可选择 Easy、Normal、Hard 三种难度的随机出题（每个难度约 200 个以日常词汇为主的单词），也可以自定义单词出题。分享题目时，会发送正中间切片的图片和挑战链接，结果也可以以图片形式分享。另有字母表、大小写切换、音效（默认关闭），并支持日语、英语、西班牙语和中文四种界面语言。在手机上可以添加到主屏幕，像应用一样游玩。无需注册。
