@@ -10,15 +10,32 @@ const lang: Lang = 'zh';
     <h1 class="page-title">{t(lang, 'aboutTitle')}</h1>
     <p class="page-lead">Haru's Lab</p>
     <p>
-      Haru's Lab 是一个小实验室，围绕有趣的点子、实用应用和轻量实验，做手机 App 与网页服务。
+      Haru's Lab 是由 <strong>Haru Nakajima</strong> 运营的个人实验室。把有趣的点子、日常小工具，以及围绕地图、语言和图像的实验，做成 App 与网页服务。
     </p>
     <p>
-      作品放在 Works。长文会发在 Blog，也会写在
+      本站是作品目录。已发布和制作中的作品集中在
+      <a href={localizedPath(lang, '/')}>Works</a>，
+      各详情页会说明它是什么、怎么用、有什么巧思，并提供 App Store / Google Play / Web 链接。这里不设博客；较长的制作记录会按需要写在
       <a href="https://note.com/nice_acacia5247" target="_blank" rel="noopener noreferrer">note</a>。
-      运营者姓名只出现在页脚署名里。
+      默认语言为日语，作品信息也可阅读英语、西班牙语和简体中文。
+    </p>
+    <h2>在这里做什么</h2>
+    <ul>
+      <li>帮助生活与个人记录的 App</li>
+      <li>地图、地理与文字游戏类网页实验</li>
+      <li>图像与插画相关的创作工具</li>
+      <li>能立刻上手试玩的快速原型</li>
+    </ul>
+    <h2>运营方式</h2>
+    <p>
+      策划、设计、实现到发布，基本由一人完成。咨询请走
+      <a href={localizedPath(lang, '/contact')}>Contact</a>。
+      隐私说明见
+      <a href={localizedPath(lang, '/privacy')}>Privacy</a>。
+      更新也会发在 X、Threads、Instagram 和 note。
     </p>
     <div class="cta-row">
-      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'navHome')}</a>
+      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'ctaWorks')}</a>
       <a class="btn btn-ghost" href={localizedPath(lang, '/contact')}>{t(lang, 'navContact')}</a>
     </div>
   </section>

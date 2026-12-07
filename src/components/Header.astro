@@ -19,7 +19,6 @@ const { lang } = Astro.props;
 const path = stripLangPrefix(Astro.url.pathname);
 const links = [
   { href: worksAnchor(lang), label: t(lang, 'navWorks'), match: '/#works' },
-  { href: localizedPath(lang, '/blog'), label: t(lang, 'navBlog'), match: '/blog' },
   { href: localizedPath(lang, '/about'), label: t(lang, 'navAbout'), match: '/about' },
   { href: localizedPath(lang, '/contact'), label: t(lang, 'navContact'), match: '/contact' },
 ];

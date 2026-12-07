@@ -1,26 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
-const blog = defineCollection({
-  loader: glob({ pattern: '**/*.{md,mdoc}', base: './src/content/blog' }),
-  schema: z.object({
-    title: z.string(),
-    titleEn: z.string().optional(),
-    titleEs: z.string().optional(),
-    titleZh: z.string().optional(),
-    date: z.coerce.date(),
-    excerpt: z.string().optional().default(''),
-    excerptEn: z.string().optional(),
-    excerptEs: z.string().optional(),
-    excerptZh: z.string().optional(),
-    bodyEn: z.string().optional(),
-    bodyEs: z.string().optional(),
-    bodyZh: z.string().optional(),
-    noteUrl: z.string().url().optional(),
-    lang: z.enum(['ja', 'en']).default('ja'),
-  }),
-});
-
 const works = defineCollection({
   loader: glob({ pattern: '*.{md,mdoc}', base: './src/content/works' }),
   schema: z.object({
@@ -56,4 +36,4 @@ const works = defineCollection({
   }),
 });
 
-export const collections = { blog, works };
+export const collections = { works };

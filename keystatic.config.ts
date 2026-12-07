@@ -5,29 +5,6 @@ export default config({
     kind: 'local',
   },
   collections: {
-    blog: collection({
-      label: 'Blog',
-      slugField: 'title',
-      path: 'src/content/blog/*',
-      format: { contentField: 'content' },
-      schema: {
-        title: fields.slug({ name: { label: 'Title (JA)' } }),
-        titleEn: fields.text({ label: 'Title (EN)', validation: { isRequired: false } }),
-        date: fields.date({ label: 'Date' }),
-        excerpt: fields.text({ label: 'Excerpt (JA)', multiline: true }),
-        excerptEn: fields.text({ label: 'Excerpt (EN)', multiline: true, validation: { isRequired: false } }),
-        noteUrl: fields.url({ label: 'Original Note URL', validation: { isRequired: false } }),
-        lang: fields.select({
-          label: 'Primary language',
-          options: [
-            { label: 'Japanese', value: 'ja' },
-            { label: 'English', value: 'en' },
-          ],
-          defaultValue: 'ja',
-        }),
-        content: fields.markdoc({ label: 'Content' }),
-      },
-    }),
     works: collection({
       label: 'Works',
       slugField: 'title',

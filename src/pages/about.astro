@@ -10,15 +10,32 @@ const lang: Lang = 'ja';
     <h1 class="page-title">{t(lang, 'aboutTitle')}</h1>
     <p class="page-lead">Haru's Lab</p>
     <p>
-      おもしろいアイデア、便利なアプリ、小さな実験をテーマに、アプリとウェブサービスをつくっているラボです。
+      Haru's Lab は、<strong>Haru Nakajima</strong> が運営する個人ラボです。おもしろいアイデア、日常で使える小さな道具、地図・ことば・画像まわりの実験を、アプリとウェブサービスとして形にしています。
     </p>
     <p>
-      作品は Works に、文章は Blog と
+      このサイトは作品カタログです。公開中・開発中の作品を
+      <a href={localizedPath(lang, '/')}>Works</a>
+      にまとめ、各詳細ページで概要・遊び方・工夫点、App Store / Google Play / Web へのリンクを案内します。ブログは設けず、制作の記録や長めの文章は必要に応じて
       <a href="https://note.com/nice_acacia5247" target="_blank" rel="noopener noreferrer">note</a>
-      に残しています。運営者名はフッターのクレジットに記載しています。
+      に残します。サイトは日本語を基本に、英語・スペイン語・中国語（簡体字）でも作品情報を読めます。
+    </p>
+    <h2>つくっているもの</h2>
+    <ul>
+      <li>生活や記録を助けるアプリ</li>
+      <li>地図・地理・ことば遊びのウェブ実験</li>
+      <li>画像やイラストまわりのクリエイティブツール</li>
+      <li>思いつきをすぐ触れる形にしたプロトタイプ</li>
+    </ul>
+    <h2>運営について</h2>
+    <p>
+      企画・デザイン・実装・公開まで、基本は一人で行っています。ご質問やご連絡は
+      <a href={localizedPath(lang, '/contact')}>Contact</a>
+      からどうぞ。個人情報の取り扱いは
+      <a href={localizedPath(lang, '/privacy')}>Privacy</a>
+      に記載しています。更新情報は X / Threads / Instagram と note でも発信しています。
     </p>
     <div class="cta-row">
-      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'navHome')}</a>
+      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'ctaWorks')}</a>
       <a class="btn btn-ghost" href={localizedPath(lang, '/contact')}>{t(lang, 'navContact')}</a>
     </div>
   </section>

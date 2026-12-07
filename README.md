@@ -1,6 +1,6 @@
 # Haru Nakajima — Personal Homepage
 
-Magazine-toned personal site for Works, Blog, About, Contact, and Privacy.
+Magazine-toned personal site for Works, About, Contact, and Privacy.
 
 ## Commands
 
@@ -13,9 +13,8 @@ npm run preview  # preview production build
 ## Content
 
 - Works: `src/content/works/*.mdoc`
-- Blog: `src/content/blog/*.mdoc`
 - Browser CMS (local): open `/keystatic` while `npm run dev` is running
-- Seed scripts: `node scripts/seed-works.mjs`, `node scripts/seed-blog.mjs`
+- Seed script: `node scripts/seed-works.mjs`
 
 ## Notes
 

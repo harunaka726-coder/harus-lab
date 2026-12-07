@@ -12,12 +12,10 @@ import {
   workIcon,
 } from '../../lib/works';
 import { getFeatureSlidesForSlugs } from '../../lib/featureSlides';
-import { getPostsSorted, postTitle, postExcerpt, postPathId } from '../../lib/blog';
 
 const lang: Lang = 'en';
 const featured = await getFeaturedWorks();
 const others = await getOtherWorks();
-const posts = (await getPostsSorted()).slice(0, 3);
 const slides = getFeatureSlidesForSlugs(featured.map((w) => workPathId(w))).map((slide) => ({
   ...slide,
   href: localizedPath(lang, `/works/${slide.slug}`),
@@ -70,31 +68,6 @@ const slides = getFeatureSlidesForSlugs(featured.map((w) => workPathId(w))).map(
                   <img class="others-icon" src={workIcon(work)} alt="" width="36" height="36" />
                   {workTitle(work, lang)}
                 </span>
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2 class="section-title">{t(lang, 'latestBlog')}</h2>
-        <a href={localizedPath(lang, '/blog')}>{t(lang, 'allPosts')}</a>
-      </div>
-      <ul class="rule-list">
-        {
-          posts.map((post) => (
-            <li>
-              <a class="rule-item reveal" href={localizedPath(lang, `/blog/${postPathId(post)}`)}>
-                <span class="rule-meta">{post.data.date.toISOString().slice(0, 10)}</span>
-                <div>
-                  <h3 class="rule-title">{postTitle(post, lang)}</h3>
-                  <p class="rule-summary">{postExcerpt(post, lang)}</p>
-                </div>
-                <span class="rule-meta">→</span>
               </a>
             </li>
           ))

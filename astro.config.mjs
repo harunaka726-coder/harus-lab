@@ -12,6 +12,12 @@ export default defineConfig({
   site: 'https://harunakajima.com',
   // Keep default `ignore`: `always` breaks Keystatic (/keystatic + /api/keystatic/*).
   // Canonicals/internal links still use trailing slashes via localizedPath().
+  redirects: {
+    '/blog': '/about/',
+    '/en/blog': '/en/about/',
+    '/es/blog': '/es/about/',
+    '/zh/blog': '/zh/about/',
+  },
   integrations: [
     react(),
     markdoc(),

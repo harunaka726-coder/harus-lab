@@ -10,15 +10,32 @@ const lang: Lang = 'es';
     <h1 class="page-title">{t(lang, 'aboutTitle')}</h1>
     <p class="page-lead">Haru's Lab</p>
     <p>
-      Un pequeño laboratorio de ideas jugables, apps útiles y experimentos rápidos — en móvil y en la web.
+      Haru's Lab es un estudio personal dirigido por <strong>Haru Nakajima</strong>. Convierte ideas jugables, pequeñas herramientas cotidianas y experimentos con mapas, lenguaje e imágenes en apps y servicios web.
     </p>
     <p>
-      Los trabajos viven aquí. También escribo en
-      <a href="https://note.com/nice_acacia5247" target="_blank" rel="noopener noreferrer">note</a>.
-      El nombre del operador aparece solo en el crédito del pie de página.
+      Este sitio es un catálogo de ese trabajo. Los proyectos publicados y en curso viven en
+      <a href={localizedPath(lang, '/')}>Works</a>,
+      y cada ficha explica qué es, cómo usarlo, qué lo hace distinto y enlaces a App Store, Google Play o la web. No hay blog aquí; las notas más largas sobre el proceso se publican en
+      <a href="https://note.com/nice_acacia5247" target="_blank" rel="noopener noreferrer">note</a>
+      cuando hace falta. El japonés es el idioma principal, con inglés, español y chino simplificado disponibles en las páginas de obras.
+    </p>
+    <h2>Qué se crea aquí</h2>
+    <ul>
+      <li>Apps que ayudan en la vida diaria y el registro personal</li>
+      <li>Experimentos web de mapas, geografía y juegos de palabras</li>
+      <li>Herramientas creativas para imagen e ilustración</li>
+      <li>Prototipos rápidos para probar una idea de inmediato</li>
+    </ul>
+    <h2>Cómo se gestiona</h2>
+    <p>
+      La idea, el diseño, la implementación y la publicación se llevan como práctica individual. Para preguntas o mensajes, usa
+      <a href={localizedPath(lang, '/contact')}>Contact</a>.
+      Los detalles de privacidad están en
+      <a href={localizedPath(lang, '/privacy')}>Privacy</a>.
+      También hay novedades en X, Threads, Instagram y note.
     </p>
     <div class="cta-row">
-      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'navHome')}</a>
+      <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'ctaWorks')}</a>
       <a class="btn btn-ghost" href={localizedPath(lang, '/contact')}>{t(lang, 'navContact')}</a>
     </div>
   </section>

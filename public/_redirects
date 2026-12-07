@@ -1,0 +1,4 @@
+/blog/* /about/ 301
+/en/blog/* /en/about/ 301
+/es/blog/* /es/about/ 301
+/zh/blog/* /zh/about/ 301
