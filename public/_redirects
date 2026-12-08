@@ -1,4 +1,10 @@
 /blog/* /about/ 301
-/en/blog/* /en/about/ 301
+/jp/blog/* /jp/about/ 301
 /es/blog/* /es/about/ 301
 /zh/blog/* /zh/about/ 301
+/en / 301
+/en/ / 301
+/en/* /:splat 301
+/ja /jp/ 301
+/ja/ /jp/ 301
+/ja/* /jp/:splat 301

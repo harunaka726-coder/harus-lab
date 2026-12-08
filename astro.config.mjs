@@ -14,19 +14,26 @@ export default defineConfig({
   // Canonicals/internal links still use trailing slashes via localizedPath().
   redirects: {
     '/blog': '/about/',
-    '/en/blog': '/en/about/',
+    '/jp/blog': '/jp/about/',
+    '/ja': '/jp/',
+    '/ja/blog': '/jp/about/',
     '/es/blog': '/es/about/',
     '/zh/blog': '/zh/about/',
+    '/en': '/',
+    '/en/about': '/about/',
+    '/en/contact': '/contact/',
+    '/en/privacy': '/privacy/',
+    '/en/works': '/works/',
   },
   integrations: [
     react(),
     markdoc(),
     sitemap({
       i18n: {
-        defaultLocale: 'ja',
+        defaultLocale: 'en',
         locales: {
-          ja: 'ja',
           en: 'en',
+          jp: 'ja',
           es: 'es',
           zh: 'zh-Hans',
         },

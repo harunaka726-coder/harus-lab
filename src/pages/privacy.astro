@@ -1,34 +1,36 @@
----
+﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { t, type Lang } from '../i18n/ui';
 
-const lang: Lang = 'ja';
+const lang: Lang = 'en';
 ---
 
 <BaseLayout lang={lang} title={t(lang, 'privacyTitle')}>
   <section class="section wrap fade-in prose">
     <h1 class="page-title">{t(lang, 'privacyTitle')}</h1>
-    <p>最終更新日: 2026-11-13</p>
+    <p>Last updated: 2026-11-13</p>
     <p>
-      本ウェブサイト（以下「当サイト」）は Haru Nakajima が運営しています。当サイトでは、より良い体験の提供や運営のため、アクセス解析や将来的な広告配信（Google AdSense 等）を利用する場合があります。
+      This website is operated by Haru Nakajima. We may use analytics and, in the future, advertising
+      services such as Google AdSense.
     </p>
-    <h2>収集する情報</h2>
+    <h2>Information we collect</h2>
     <p>
-      Cookie や類似技術により、ブラウザの種類、訪問日時、閲覧ページ、おおまかな地域などの情報が自動的に収集されることがあります。お問い合わせフォームを利用する場合、送信内容に含まれる情報が収集されます。
+      Cookies and similar technologies may collect browser type, visit time, pages viewed, and approximate
+      region. If you use the contact form, the information you submit is collected.
     </p>
-    <h2>広告について</h2>
+    <h2>Advertising</h2>
     <p>
-      Google 等の第三者配信事業者が Cookie を使用して、ユーザーの当サイトや他のウェブサイトへの過去のアクセス情報に基づいて広告を配信することがあります。ユーザーは
-      <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google の広告設定</a>
-      でパーソナライズ広告を無効にできます。
+      Third-party vendors, including Google, may use cookies to serve ads based on prior visits to this
+      or other websites. You can opt out of personalized advertising in
+      <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.
     </p>
-    <h2>データの利用目的</h2>
+    <h2>How we use information</h2>
     <ul>
-      <li>サイトの改善・不正利用の防止</li>
-      <li>お問い合わせへの回答</li>
-      <li>広告の配信および効果測定（導入後）</li>
+      <li>Improve the site and prevent abuse</li>
+      <li>Respond to inquiries</li>
+      <li>Serve and measure ads (after adoption)</li>
     </ul>
-    <h2>お問い合わせ</h2>
-    <p>本ポリシーに関するお問い合わせは、Contact ページのフォームよりご連絡ください。</p>
+    <h2>Contact</h2>
+    <p>For privacy questions, use the form on the Contact page.</p>
   </section>
 </BaseLayout>

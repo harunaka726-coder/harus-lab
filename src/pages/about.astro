@@ -1,8 +1,8 @@
----
+﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { t, localizedPath, type Lang } from '../i18n/ui';
 
-const lang: Lang = 'ja';
+const lang: Lang = 'en';
 ---
 
 <BaseLayout lang={lang} title={t(lang, 'aboutTitle')}>
@@ -10,29 +10,29 @@ const lang: Lang = 'ja';
     <h1 class="page-title">{t(lang, 'aboutTitle')}</h1>
     <p class="page-lead">Haru's Lab</p>
     <p>
-      Haru's Lab は、<strong>Haru Nakajima</strong> が運営する個人ラボです。おもしろいアイデア、日常で使える小さな道具、地図・ことば・画像まわりの実験を、アプリとウェブサービスとして形にしています。
+      Haru's Lab is a personal studio run by <strong>Haru Nakajima</strong>. It turns playful ideas, small everyday tools, and experiments with maps, language, and images into apps and web services.
     </p>
     <p>
-      このサイトは作品カタログです。公開中・開発中の作品を
-      <a href={localizedPath(lang, '/')}>Works</a>
-      にまとめ、各詳細ページで概要・遊び方・工夫点、App Store / Google Play / Web へのリンクを案内します。ブログは設けず、制作の記録や長めの文章は必要に応じて
+      This site is a catalog of that work. Released and in-progress projects live under
+      <a href={localizedPath(lang, '/')}>Works</a>,
+      with each detail page covering what it is, how to use it, what makes it distinctive, and links to the App Store, Google Play, or the web. There is no blog here; longer making-of notes go on
       <a href="https://note.com/nice_acacia5247" target="_blank" rel="noopener noreferrer">note</a>
-      に残します。サイトは日本語を基本に、英語・スペイン語・中国語（簡体字）でも作品情報を読めます。
+      when needed. English is the default language, with Japanese, Spanish, and Simplified Chinese available for work pages.
     </p>
-    <h2>つくっているもの</h2>
+    <h2>What gets made here</h2>
     <ul>
-      <li>生活や記録を助けるアプリ</li>
-      <li>地図・地理・ことば遊びのウェブ実験</li>
-      <li>画像やイラストまわりのクリエイティブツール</li>
-      <li>思いつきをすぐ触れる形にしたプロトタイプ</li>
+      <li>Apps that help with daily life and personal logging</li>
+      <li>Web experiments around maps, geography, and word play</li>
+      <li>Creative tools for images and illustration</li>
+      <li>Quick prototypes that let an idea be tried right away</li>
     </ul>
-    <h2>運営について</h2>
+    <h2>How it is run</h2>
     <p>
-      企画・デザイン・実装・公開まで、基本は一人で行っています。ご質問やご連絡は
-      <a href={localizedPath(lang, '/contact')}>Contact</a>
-      からどうぞ。個人情報の取り扱いは
+      Planning, design, implementation, and release are handled as a one-person practice. Questions and messages are welcome via
+      <a href={localizedPath(lang, '/contact')}>Contact</a>.
+      Privacy details are on the
       <a href={localizedPath(lang, '/privacy')}>Privacy</a>
-      に記載しています。更新情報は X / Threads / Instagram と note でも発信しています。
+      page. Updates also appear on X, Threads, Instagram, and note.
     </p>
     <div class="cta-row">
       <a class="btn" href={localizedPath(lang, '/')}>{t(lang, 'ctaWorks')}</a>

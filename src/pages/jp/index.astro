@@ -1,4 +1,4 @@
----
+﻿---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SiteName from '../../components/SiteName.astro';
 import FeatureSlideshow from '../../components/FeatureSlideshow.astro';
@@ -13,7 +13,7 @@ import {
 } from '../../lib/works';
 import { getFeatureSlidesForSlugs } from '../../lib/featureSlides';
 
-const lang: Lang = 'en';
+const lang: Lang = 'ja';
 const featured = await getFeaturedWorks();
 const others = await getOtherWorks();
 const slides = getFeatureSlidesForSlugs(featured.map((w) => workPathId(w))).map((slide) => ({

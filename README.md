@@ -18,7 +18,7 @@ npm run preview  # preview production build
 
 ## Notes
 
-- Japanese is default (`/`). English lives under `/en/...`
+- English is default (`/`). Japanese lives under `/jp/...` (Spanish `/es`, Chinese `/zh`)
 - Contact form URLs are placeholders in `src/pages/contact.astro` (and EN)
 - Domain / deploy / AdSense tags are intentionally out of scope for v1
 - Planning notes: `docs/question.txt`

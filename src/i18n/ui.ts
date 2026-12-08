@@ -1,15 +1,16 @@
 export type Lang = 'ja' | 'en' | 'es' | 'zh';
 
 export const languages: Record<Lang, string> = {
-  ja: '日本語',
   en: 'ENGLISH',
+  ja: '日本語',
   es: 'ESPAÑOL',
   zh: '中文簡体',
 };
 
-export const langCodes: Lang[] = ['ja', 'en', 'es', 'zh'];
+/** Display order in the language switcher. */
+export const langCodes: Lang[] = ['en', 'ja', 'es', 'zh'];
 
-export const defaultLang: Lang = 'ja';
+export const defaultLang: Lang = 'en';
 
 const ui = {
   ja: {
@@ -188,18 +189,35 @@ export function isLang(value: string | undefined): value is Lang {
   return value === 'ja' || value === 'en' || value === 'es' || value === 'zh';
 }
 
+/** URL folder for a language. Empty = site default (unprefixed). Japanese uses `/jp`. */
+export function langPrefix(lang: Lang): string {
+  if (lang === defaultLang) return '';
+  if (lang === 'ja') return 'jp';
+  return lang;
+}
+
+/** Map a URL segment to a language (`jp`/`ja` → Japanese). */
+export function langFromPrefix(segment: string | undefined): Lang | undefined {
+  if (!segment) return undefined;
+  if (segment === 'jp' || segment === 'ja') return 'ja';
+  if (isLang(segment)) return segment;
+  return undefined;
+}
+
+const urlLocaleSegments = new Set(['en', 'ja', 'jp', 'es', 'zh']);
+
 export function getLangFromUrl(url: URL): Lang {
   const [, maybe] = url.pathname.split('/');
-  if (isLang(maybe) && maybe !== 'ja') return maybe;
-  return 'ja';
+  return langFromPrefix(maybe) ?? defaultLang;
 }
 
 /** Path without locale prefix and without trailing slash (except `/`). */
 export function stripLangPrefix(pathname: string): string {
   const parts = pathname.split('/');
   const maybe = parts[1];
-  const rest =
-    isLang(maybe) && maybe !== 'ja' ? '/' + parts.slice(2).join('/') : pathname;
+  const rest = urlLocaleSegments.has(maybe ?? '')
+    ? '/' + parts.slice(2).join('/')
+    : pathname;
   if (rest === '/' || rest === '') return '/';
   return rest.replace(/\/$/, '') || '/';
 }
@@ -212,11 +230,13 @@ function withTrailingSlash(path: string): string {
 /** Locale-aware href that always ends with `/` (matches Cloudflare Pages). */
 export function localizedPath(lang: Lang, path: string): string {
   const clean = (path.startsWith('/') ? path : `/${path}`).replace(/\/$/, '') || '/';
-  if (lang === 'ja') return withTrailingSlash(clean);
-  if (clean === '/') return withTrailingSlash(`/${lang}`);
-  return withTrailingSlash(`/${lang}${clean}`);
+  const prefix = langPrefix(lang);
+  if (!prefix) return withTrailingSlash(clean);
+  if (clean === '/') return withTrailingSlash(`/${prefix}`);
+  return withTrailingSlash(`/${prefix}${clean}`);
 }
 
 export function worksAnchor(lang: Lang): string {
-  return lang === 'ja' ? '/#works' : `/${lang}/#works`;
+  const prefix = langPrefix(lang);
+  return prefix ? `/${prefix}/#works` : '/#works';
 }
