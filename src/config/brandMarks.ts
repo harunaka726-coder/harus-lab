@@ -25,6 +25,7 @@ export const brandMarkBySlug: Record<string, string> = {
   'married-hunt': '#000000',
   'ground-ball-hitter': '#556B2F',
   'fly-ball-hitter': '#2D6CDF',
+  pebbler: '#A8B9B9',
 };
 
 export const defaultBrandMark = brandMarkBySlug['time-capsule-quiz'] ?? '#D85A3A';
