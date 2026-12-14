@@ -1,0 +1,60 @@
+---
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const options = [
+  { id: 'all', label: t(lang, 'filterAll') },
+  { id: 'ios', label: t(lang, 'platformIos') },
+  { id: 'android', label: t(lang, 'platformAndroid') },
+  { id: 'web', label: t(lang, 'platformWeb') },
+] as const;
+---
+
+<div class="platform-filter" data-platform-filter role="group" aria-label={t(lang, 'platformFilter')}>
+  {
+    options.map((opt, i) => (
+      <button
+        type="button"
+        class:list={['platform-filter-btn', i === 0 && 'is-active']}
+        data-platform={opt.id}
+        aria-pressed={i === 0 ? 'true' : 'false'}
+      >
+        {opt.label}
+      </button>
+    ))
+  }
+</div>
+
+<script>
+  function applyPlatformFilter(root: ParentNode, platform: string) {
+    root.querySelectorAll<HTMLElement>('[data-platforms]').forEach((el) => {
+      const platforms = (el.dataset.platforms || '').split(/\s+/).filter(Boolean);
+      el.hidden = !(platform === 'all' || platforms.includes(platform));
+    });
+
+    root.querySelectorAll<HTMLElement>('[data-platform-section]').forEach((section) => {
+      section.hidden = section.querySelectorAll('[data-platforms]:not([hidden])').length === 0;
+    });
+  }
+
+  function bindFilter(filter: HTMLElement) {
+    const scope = filter.closest('main') ?? document;
+    filter.querySelectorAll<HTMLButtonElement>('[data-platform]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const platform = btn.dataset.platform || 'all';
+        filter.querySelectorAll<HTMLButtonElement>('[data-platform]').forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        applyPlatformFilter(scope, platform);
+      });
+    });
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-platform-filter]').forEach(bindFilter);
+</script>

@@ -685,11 +685,61 @@ p {
   box-shadow: 0 10px 24px rgba(28, 25, 22, 0.12);
   background: var(--paper);
   object-fit: cover;
+  flex-shrink: 0;
   transition: transform 0.28s ease;
 }
 
 .app-tile:hover .app-icon {
   transform: scale(1.08);
+}
+
+.platform-marks {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+  color: var(--ink-soft);
+  line-height: 0;
+}
+
+.platform-mark {
+  display: inline-flex;
+  opacity: 0.72;
+}
+
+.platform-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem 0.85rem;
+  margin: 0 0 0.15rem;
+}
+
+.platform-filter-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0.15rem 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.86rem;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+
+.platform-filter-btn:hover {
+  color: var(--ink);
+}
+
+.platform-filter-btn.is-active {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+[data-platforms][hidden],
+[data-platform-section][hidden] {
+  display: none !important;
 }
 
 .app-tile-title {
