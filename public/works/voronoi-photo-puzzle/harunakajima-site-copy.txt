@@ -1,0 +1,56 @@
+Voronoi Photo Puzzle — copy for https://harunakajima.com/
+(JA / EN / ES / ZH)
+https://voronoiphotopuzzle.harunakajima.com/
+================================================
+
+
+------------------------------------------------------------
+日本語 (Japanese)
+------------------------------------------------------------
+
+【短い説明】
+写真をボロノイ分割したピースを、母点をドラッグして元の一枚に戻すパズル。
+
+【詳細な説明】
+Voronoi Photo Puzzle（ボロノイ・フォト・パズル）は、1枚の写真をボロノイ図で分割し、散らばったセルを正しい位置へ戻していくブラウザ向けパズルです。各セルは「母点」と呼ばれる点に対応しており、母点をドラッグすると、そのセルに切り取られた写真の一部が一緒に動きます。元の位置の近くまで近づけるとスナップして固定され、すべて揃うと写真が再び一枚に戻ります。
+
+ピース数は 6／12／20／36 から選べ、サンプル画像のほか、自分の写真をアップロードして遊べます。母点の表示（非表示・白・黒）や境界線のオン／オフ、シャッフル、ターゲット画像の確認も可能です。手動で解くほか、自動再生で約30秒かけてゆっくり元画像へ戻すデモも用意しており、再生中はスライダーで途中の状態をscrub（前後に動かす）できます。完成タイム付きの挑戦や、盤面画像でのシェアにも対応。日本語・英語・スペイン語・中国語の4言語表示。登録不要で、スマホ・PCのどちらでも遊べます。
+
+
+------------------------------------------------------------
+English
+------------------------------------------------------------
+
+【Short description】
+A puzzle where you restore a photo by dragging Voronoi seed points back into place.
+
+【Detailed description】
+Voronoi Photo Puzzle is a browser puzzle that splits one photo into Voronoi cells, then asks you to put the scattered pieces back together. Each cell belongs to a “seed” point—drag a seed and the photo fragment clipped to that cell moves with it. Get close enough to the original spot and it snaps into place; when every piece is locked, the photo becomes whole again.
+
+Choose 6, 12, 20, or 36 pieces. Play with the sample image or upload your own photo. You can show or hide seeds (off / white / black), toggle cell borders, shuffle, and peek at the target image. Besides solving by hand, Auto play slowly restores the image over about 30 seconds, and a scrubber slider lets you move forward or back through that motion. Share a board image (and a short link when available). Interface languages: Japanese, English, Spanish, and Chinese. No sign-up—play on phone or desktop.
+
+
+------------------------------------------------------------
+Español (Spanish)
+------------------------------------------------------------
+
+【Descripción breve】
+Un puzle en el que restauras una foto arrastrando los puntos semilla de Voronoi a su sitio.
+
+【Descripción detallada】
+Voronoi Photo Puzzle es un puzle de navegador que divide una foto en celdas de Voronoi y te pide volver a unir las piezas dispersas. Cada celda pertenece a un punto «semilla»: al arrastrarlo, se mueve el fragmento de foto recortado a esa celda. Acércalo lo suficiente a su posición original y encaja; cuando todas están fijas, la foto vuelve a ser una sola imagen.
+
+Elige 6, 12, 20 o 36 piezas. Usa la imagen de muestra o sube tu propia foto. Puedes mostrar u ocultar las semillas (apagado / blanco / negro), activar o desactivar los bordes, barajar y consultar la imagen objetivo. Además de resolverlo a mano, la reproducción automática restaura la imagen lentamente en unos 30 segundos, y un deslizador te permite avanzar o retroceder en ese movimiento. Comparte una imagen del tablero (y un enlace corto cuando esté disponible). Idiomas de la interfaz: japonés, inglés, español y chino. Sin registro: juega en el móvil o en el ordenador.
+
+
+------------------------------------------------------------
+中文 (Chinese)
+------------------------------------------------------------
+
+【简短说明】
+通过拖动 Voronoi 母点，把被分割的照片拼回完整画面的解谜。
+
+【详细说明】
+Voronoi Photo Puzzle 是一款浏览器解谜：把一张照片按 Voronoi 图切成若干单元，再把打乱的碎片拼回原位。每个单元对应一个「母点」——拖动母点，该单元裁切出的照片片段会一起移动。靠近原始位置时会吸附锁定；全部锁定后，照片重新合为一张完整画面。
+
+可选 6／12／20／36 块。可用示例图，也可上传自己的照片。可切换母点显示（隐藏／白／黑）、边界线开关、打乱，以及查看目标图。除了亲手拼图，还有约 30 秒的自动回放，用滑块还能前后拖动查看还原过程。可分享盘面图片（以及可用时的短链接）。界面支持日语、英语、西班牙语和中文。无需注册，手机与电脑均可游玩。
