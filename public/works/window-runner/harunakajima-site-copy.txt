@@ -1,0 +1,64 @@
+Window Runner — copy for https://harunakajima.com/
+(JA / EN / ES / ZH)
+https://windowrunner.harunakajima.com/
+================================================
+
+
+------------------------------------------------------------
+日本語 (Japanese)
+------------------------------------------------------------
+
+【短い説明】
+車窓の景色に合わせて走るピクトグラム。GPSとカメラで、窓の外と同じように歩き・走り・休む。
+
+【詳細な説明】
+Window Runner（ウィンドウ・ランナー）は、車や電車の窓から見える景色の流れに合わせて、画面の中の人型ピクトグラムが歩き、走り、立ち止まるブラウザ体験です。スマホを窓辺に置けば、外の景色がスクロールするスピードに合わせてランナーの足取りが変わり、窓ガラスに映る小さな誰かが一緒に旅をしているような感覚になります。タイトルの「Window Runner」には、窓（window）の向こうを走る人、という意味をそのまま込めました。
+
+速さの主役はGPSです。移動速度が上がるとランナーは全力疾走に近づき、ほぼ止まると足も止まります。カメラは補助で、画面の流れから光学フローを読み取り、GPSのベース速度に最大およそ20％のブーストを足します。向きは風景の流れから自動で決まります。ジャンプボタンで短いホップ、＋／−で分身を増やしたり減らしたり、ドラッグやピンチで位置とサイズを変え、顔写真を貼れば自分や友人の顔で走れます。空きスペースをタップすると全員のサイズや顔をまとめて変えられます。フルスクリーンでは横向きの車窓ビューに切り替わります。
+
+サンプル背景でのデモ調整もでき、登録は不要。日本語・英語・スペイン語・中国語に対応しています。長距離の車窓でぼんやり眺めたいとき、子どもと一緒に「あれ、今走ってる！」と笑い合うとき——移動そのものを、ちょっとした伴走の遊びに変えるための小さなツールです。
+
+
+------------------------------------------------------------
+English
+------------------------------------------------------------
+
+【Short description】
+A pictogram that runs with your car-window view. GPS and camera make it walk, run, or rest like the scenery outside.
+
+【Detailed description】
+Window Runner is a browser experience where a stick-figure pictogram walks, runs, and pauses in sync with the scenery flowing past a car or train window. Rest your phone by the glass and the runner’s gait follows how fast the outside world scrolls by—as if a tiny companion were sharing the ride on the other side of the pane. The name “Window Runner” is literal: someone running beyond the window.
+
+GPS drives the primary speed. Faster travel pushes the figure toward a hard run; near-still motion brings the feet to rest. The camera is assist-only: optical flow from the live view can add up to about a 20% boost on top of the GPS base. Facing flips automatically from the direction of scenery flow. Hop with the jump button; add or remove clone runners with + / −; drag and pinch to place and resize; stick on a face photo so you—or a friend—can be the one racing past. Tap empty space to change everyone’s size or face at once. Fullscreen switches to a landscape car-window view.
+
+You can also fine-tune with a demo/test background. No sign-up. Interface languages: Japanese, English, Spanish, and Chinese. For long rides when you want something gentle to watch, or a shared laugh of “look—it’s running now!” with kids—Window Runner turns ordinary travel into a small, companionable game.
+
+
+------------------------------------------------------------
+Español (Spanish)
+------------------------------------------------------------
+
+【Descripción breve】
+Un pictograma que corre al ritmo de la vista por la ventanilla. Con GPS y cámara camina, corre o descansa como el paisaje exterior.
+
+【Descripción detallada】
+Window Runner es una experiencia de navegador en la que un pictograma humanoide camina, corre y se detiene al ritmo del paisaje que pasa por la ventanilla del coche o del tren. Si dejas el móvil junto al cristal, el paso del corredor sigue la velocidad con la que el exterior se desliza: como si un pequeño acompañante viajara contigo al otro lado del cristal. El nombre “Window Runner” es literal: alguien que corre más allá de la ventana.
+
+El GPS manda en la velocidad. Cuanto más rápido te mueves, más se acerca a una carrera intensa; si casi te detienes, también paran los pies. La cámara solo asiste: el flujo óptico de la imagen en vivo puede sumar hasta un 20 % de impulso sobre la base del GPS. La orientación se decide sola según el sentido del paisaje. El botón de salto hace un pequeño brinco; con + / − añades o quitas clones; arrastra y pellizca para colocar y cambiar el tamaño; pega una foto de cara para que corra tu rostro—o el de un amigo. Toca el espacio vacío para editar el tamaño o la cara de todos a la vez. A pantalla completa pasa a una vista apaisada de ventanilla.
+
+También puedes ajustar con un fondo de demostración. No hace falta registrarse. Idiomas: japonés, inglés, español y chino. Para trayectos largos en los que quieras mirar algo suave, o reírte en familia con un “¡mira, ahora está corriendo!”—Window Runner convierte el viaje cotidiano en un pequeño juego de compañía.
+
+
+------------------------------------------------------------
+中文 (Chinese)
+------------------------------------------------------------
+
+【简短说明】
+跟着车窗外风景奔跑的象形小人。靠 GPS 与摄像头，像窗外一样走、跑、停。
+
+【详细说明】
+Window Runner（车窗跑者）是一款浏览器体验：画面里的人形象形图会跟着汽车或火车窗外掠过的风景一起走、跑、停下。把手机搁在窗边，小人的步态会随窗外滚动的速度变化——仿佛有个小小旅伴在玻璃另一侧与你同行。名字 “Window Runner” 很直白：在窗外奔跑的人。
+
+速度以 GPS 为主。开得越快，越接近全力奔跑；几乎停下时，脚步也会停下。摄像头只做辅助：从实时画面读取光流，最多在 GPS 基础速度上再加约 20% 的加速。朝向会根据风景流动自动切换。用跳跃按钮完成短跳；用 ＋／− 增减分身；拖动与双指捏合调整位置和大小；贴上脸部照片，就能让自己或朋友的脸去奔跑。点空白处可一次改全体的大小或脸。全屏会切到横向车窗视角。
+
+也可用测试背景做演示调节。无需注册。界面支持日语、英语、西班牙语和中文。适合长途车程里想轻轻看一会儿的时候，也适合和孩子一起喊“你看，它在跑！”——把平常的移动，变成一点点结伴同行的小游戏。
