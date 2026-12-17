@@ -13,6 +13,7 @@ export const brandMarkBySlug: Record<string, string> = {
   'mens-cycle': '#E08520',
   'window-runner': '#FFFFFF',
   madokei: '#000000',
+  ticktone: '#F96441',
   logroom: '#738365',
   'goo-choki-paa': '#8E8A86',
   henohenomoheji: '#18120E',

@@ -1,0 +1,51 @@
+TickTone - Visual Color Clock
+
+Visual clock that changes colors by time block. Timer, Pomodoro, widget & more.
+
+Visualize "what time it is now" and "how much time is left" through intuitive colors. TickTone is a minimal, aesthetic time-management clock app designed to make the passage of time visible at a glance.
+
+Whether you struggle with time blindness, want to stay focused with time blocking, or want to help young children understand daily routines before they can read a clock, TickTone supports your daily rhythm in style.
+
+━━━━━━━━━━━━━━━━━━
+■ Key Features
+━━━━━━━━━━━━━━━━━━
+
+1. Automatic Color Changes by Time Block
+- Assign custom colors, labels, and emojis to any time block of your day.
+- Example: "9:00–12:00 Focus Time (Blue)", "15:00–15:20 Snack Break (Orange)".
+- Receive notifications right when your schedule transitions to the next color block.
+
+2. Visual Remaining-Time Progress Bar
+- A clean progress bar shows the remaining time of your current event at a glance.
+- Easily see how many minutes are left until the next transition to prevent hyperfocus and stay on schedule.
+
+3. 4 Flexible Display Views
+- 1-Hour Dial: Displays the current hour as color-coded sectors on an analog clock face.
+- 12-Hour Dial: Visualizes the upcoming 12 hours of your schedule on an analog dial.
+- 24-Hour Dial: Overview your entire day's balance like a 24-hour pie chart.
+- Vertical Timeline: View and edit your daily blocks in a clean vertical schedule list.
+
+4. Built-in Timer & Pomodoro Timer
+- Includes a standard countdown timer plus a Pomodoro timer for structured focus and break cycles—all in one app.
+
+5. Landscape Desk Clock Mode (Always-On Display)
+- Place your phone or tablet horizontally on a stand with auto-sleep disabled to use it as a dedicated desk color clock while studying or working.
+
+6. Home Screen Widgets
+- Check your current time block color and label directly from your home screen without opening the app.
+
+7. Calendar Sync & .ics Import
+- Import events from your device's calendar (such as Google Calendar) or .ics files to automatically color-code your clock.
+
+8. Customizable Appearance Themes & Curated Color Palettes
+- Appearance Themes: Switch between "Minimal", "Glass", "Paper", "Dark", and "Kids Mode" (featuring large numbers and emojis for easy reading).
+- Color Sets: Choose from curated, tone-matched palettes including Vivid, Pastel, Dull/Dusty, and more for an effortlessly stylish look.
+
+━━━━━━━━━━━━━━━━━━
+■ Recommended For
+━━━━━━━━━━━━━━━━━━
+- Anyone who finds digital numbers alone hard to feel the passage of time (time blindness).
+- Professionals and students practicing time blocking or the Pomodoro Technique.
+- People who get deeply absorbed in tasks and lose track of transitions.
+- Minimalists looking for an aesthetic desk clock app.
+- Families teaching children daily routines with colors ("Blue means clean-up time, pink means brush your teeth").
