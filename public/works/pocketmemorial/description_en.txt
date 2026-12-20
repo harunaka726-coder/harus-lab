@@ -1,0 +1,90 @@
+Pocket Memorial - A Quiet Grave Visit on Your Phone
+
+https://pocketmemorial.harunakajima.com
+
+━━━━━━━━━━━━━━━━━━
+■ Short Description
+━━━━━━━━━━━━━━━━━━
+
+A free, no-login web app for quiet grave visits on your phone. Offer flowers and incense, tidy the grave, and take a moment to remember someone, anytime.
+
+━━━━━━━━━━━━━━━━━━
+■ Full Description
+━━━━━━━━━━━━━━━━━━
+
+Pocket Memorial is a web app (PWA) that lets you quietly visit a loved one's grave from your phone. Use it when the grave is too far away, when life is too busy, or when you simply feel like pausing to remember.
+
+There is no sign-up and no login. Everything you enter (names, dates, photos, visit records) is stored only on your own device. There are no ads. There are no flashy effects or pushy notifications, so you can settle your mind and spend time with the person you are remembering.
+
+━━━━━━━━━━━━━━━━━━
+■ Key Features
+━━━━━━━━━━━━━━━━━━
+
+1. Four Spaces to Choose From
+- Japanese-style grave: a Japanese stone monument with a flower vase on each side.
+- Western-style grave: a Western-style headstone scene.
+- Small garden: a modest garden scene with a bench.
+- Photo frame: no grave at all, just a portrait displayed in a white matte against a plain background.
+- With Premium, you can also use a photo of the actual grave as the background.
+
+2. Place Offerings
+- Choose from two kinds of flowers, incense, Japanese sweets, fruit, coffee, beer and sake.
+- Flowers go into the vases on either side; other items sit naturally on the offering stone, each with a faint soft shadow beneath it.
+- Incense releases a thin wisp of smoke that drifts and sways.
+- Tap an item briefly to put it away, or drag it to move it. Offerings fade gently after a few days.
+- With Premium, you can offer a photo of a personal keepsake as a custom offering.
+
+3. Tidy the Grave
+- When some time has passed since your last visit, weeds (spring and summer) or fallen leaves (autumn and winter) gradually gather on the gravel.
+- Tap "Clean" and a wooden bucket appears: leaves are swept sideways, and weeds float up and fade away. You can also tap each one directly.
+- The tidied scene becomes part of that day's record.
+
+4. Display a Portrait
+- Drag the portrait with your finger to place it anywhere, and pinch to resize it. Tap to cycle through multiple photos (multiple photos require Premium).
+- Subtle text shows the name, nickname, date of passing, days until the next memorial rite, and how old they would be today.
+
+5. Never Miss a Memorial Date
+- Based on Japanese memorial rites (1st, 3rd, 7th anniversaries, and so on), Obon (August 13) and the anniversary of passing, the app counts the days to the next milestone.
+- Turn on notifications for a gentle reminder on the day and the day before.
+- Export dates to a calendar (.ics) and add them to the calendar app you already use.
+
+6. A Quiet Record
+- Days you visited, offerings you made and days you tidied the grave are kept in a calendar and timeline.
+- Add a short note to the person you are remembering.
+- Look back at the scene from any past day as an image.
+
+7. Share as an Image
+- Turn the current scene into a single image to send to family or save to your device. Buttons such as Clean and Offer are not included in the picture.
+- It's a gentle way to tell family far away, "I tended the grave today."
+
+8. Multiple Spaces (Premium)
+- The free version holds one space. Premium lets you create and switch between several spaces, for family members, pets and more.
+
+9. Works Like an App
+- Add it to your home screen and launch it like a native app (PWA). After the first visit it can open even with an unstable connection.
+- Available in Japanese and English. You can also back up and restore your data.
+
+━━━━━━━━━━━━━━━━━━
+■ Pricing
+━━━━━━━━━━━━━━━━━━
+- Core features: free.
+- Premium: 500 yen, one-time purchase (tax included). Removes the limit on spaces and adds multiple photos, a real grave photo background and photo offerings.
+- Support tip (optional): 300 / 500 / 1,000 yen. It does not change any features.
+- Payments are handled by Stripe and support credit cards, Apple Pay and Google Pay.
+- Because there is no login, if you change devices you can reactivate Premium with "Restore purchase" in Settings, using the email address you used at checkout.
+
+━━━━━━━━━━━━━━━━━━
+■ Privacy
+━━━━━━━━━━━━━━━━━━
+- What you enter is stored only on your device and is never sent to the operator's servers.
+- To improve the service, anonymous page views and action counts are collected with Google Analytics. Names, photos, dates and notes are never sent.
+
+━━━━━━━━━━━━━━━━━━
+■ Recommended For
+━━━━━━━━━━━━━━━━━━
+- People who live far from the grave or are too busy to visit often.
+- Anyone who wants a place to direct their thoughts on days they can't go.
+- Those who want a quiet moment of remembrance within daily life.
+- Families who want to share "I tidied the grave today" with each other.
+- Anyone who wants a gentle place to remember a pet or a loved one.
+- Anyone who doesn't want to forget memorial dates and anniversaries.
