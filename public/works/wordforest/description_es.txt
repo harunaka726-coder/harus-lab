@@ -1,0 +1,87 @@
+Word Forest - Cada hábito de tu escritura, al descubierto.
+
+https://wordforest.harunakajima.com
+
+━━━━━━━━━━━━━━━━━━
+■ Descripción breve
+━━━━━━━━━━━━━━━━━━
+
+Una obra web gratuita y sin inicio de sesión que convierte cualquier texto en inglés en un bosque de todas las frases en las que podría haberse convertido. Elige una palabra, sigue las ramas y descubre los hábitos ocultos en tu forma de escribir.
+
+━━━━━━━━━━━━━━━━━━
+■ Descripción completa
+━━━━━━━━━━━━━━━━━━
+
+Word Forest lee un texto y aprende qué palabras suelen seguir a cuáles. Después te deja construir una frase palabra a palabra, mientras todas las demás palabras que podrían haber venido a continuación se ramifican alrededor de tu camino como las ramas de un árbol. Las ramas gruesas son las continuaciones que el texto sigue con más frecuencia; los filamentos tenues son las más raras. Una frase deja de parecer una simple línea y pasa a ser una ruta entre un bosque de posibilidades.
+
+Puedes empezar con uno de los siete clásicos incluidos, o pegar, arrastrar o abrir tu propio texto: un diario, un ensayo, la letra de una canción, un discurso, el borrador de una novela. Cuanto más texto propio le des, con más claridad aparecen tus hábitos personales: las palabras a las que recurres una y otra vez, las expresiones en las que siempre te apoyas, los giros que nunca tomas.
+
+Está pensado como arte generativo, tranquilo y minimalista, más que como una herramienta. No hay nada que registrar y el texto que escribes nunca sale de tu navegador. Todo se calcula y se dibuja en tu propio dispositivo.
+
+━━━━━━━━━━━━━━━━━━
+■ Características principales
+━━━━━━━━━━━━━━━━━━
+
+1. Trace: construye una frase palabra a palabra
+- Elige una palabra inicial en la parte inferior de la pantalla. Las siguientes palabras más probables florecen a la derecha; toca una para añadirla a tu frase y sigue adelante.
+- Toca cualquier palabra anterior que no elegiste para ramificarte en otra dirección.
+- Cuando la frase llega a un punto, un signo de exclamación o un signo de interrogación, pulsa "Complete & Zoom Out". La cámara se aleja para mostrar tu camino entre todas las frases que podría haber sido.
+
+2. Auto-Grow: mira cómo el bosque crece solo
+- El árbol crece por sí mismo mientras una cámara de seguimiento acompaña cada palabra nueva y, al final, se aleja con un zoom lento para revelar el bosque entero.
+- "Probable" elige siempre la palabra siguiente más probable. "Wander" lanza dados ponderados, así que cada reproducción hace crecer un bosque distinto.
+- Puedes repetir la muestra tantas veces como quieras.
+
+3. Cómo leer el árbol
+- El grosor de la línea indica la probabilidad: cuanto más gruesa es la rama, más a menudo el texto sigue esa palabra con la siguiente.
+- Cada palabra conserva un color estable, elegido automáticamente de una paleta cuidada, así que la misma palabra se reconoce allí donde aparezca en el árbol.
+- Se muestran hasta cinco ramas principales por palabra, con vistas previas tenues de las alternativas no elegidas y muchos filamentos finísimos para la larga cola de continuaciones poco frecuentes.
+- Pasa el cursor sobre una palabra para iluminar el camino que lleva hasta ella.
+
+4. Siete textos clásicos incluidos
+- Alicia en el país de las maravillas, El maravilloso mago de Oz, El príncipe feliz, el Discurso de Gettysburg, La metamorfosis, Un escándalo en Bohemia y Meditaciones.
+- Cambia entre ellos y compara cómo el ritmo de cada autor da forma a un bosque distinto.
+
+5. Haz crecer un bosque con tu propia escritura
+- Pega texto, arrastra y suelta un archivo de texto sobre la página, o abre un archivo .txt. Un contador en vivo muestra el número de palabras y frases mientras escribes, junto con una guía de la longitud recomendada (funciona mejor con unas 500 a 15.000 palabras).
+- Funciona con textos en inglés.
+
+6. Tres temas
+- Ink: papel cálido y tinta negra, con acento bermellón o negro a elegir.
+- Prism: un espectro de color sobre fondo claro.
+- Midnight: palabras luminosas sobre fondo oscuro, con un suave resplandor.
+- Los temas se funden con suavidad y el contraste del texto se ajusta automáticamente.
+
+7. Orden de Markov y controles precisos
+- El orden 1 ofrece una ramificación amplia y rica. El orden 2 es más coherente, con menos ramas pero más naturales.
+- Fit encuadra el árbol completo. Arrastra para desplazarte y usa la rueda del ratón o el gesto de pellizco para acercar y alejar. En escritorio hay atajos de teclado.
+
+8. Comparte tu bosque
+- Cuando la frase está terminada, comparte una tarjeta con la imagen de tu árbol y tu frase. Puedes usar el menú de compartir del dispositivo, publicar en X, copiar el texto o descargar la imagen.
+- Oculta la interfaz para una captura limpia (tecla H en escritorio o botón "Hide UI" en el móvil) y haz tu propia captura de pantalla.
+
+9. Hecho para ordenador y móvil
+- Diseño adaptable con controles táctiles, iconos accesibles con una mano y zoom con los dedos.
+
+━━━━━━━━━━━━━━━━━━
+■ Precios
+━━━━━━━━━━━━━━━━━━
+- Uso gratuito. Sin cuenta, sin registro y sin compras dentro de la aplicación.
+- El sitio muestra publicidad para cubrir los costes de funcionamiento.
+
+━━━━━━━━━━━━━━━━━━
+■ Privacidad
+━━━━━━━━━━━━━━━━━━
+- El texto que pegas, escribes, arrastras o abres se procesa por completo dentro de tu navegador. Nunca se sube ni se guarda en ningún servidor.
+- Las tarjetas para compartir se generan en tu dispositivo y solo salen de él si eliges compartirlas o descargarlas.
+- Para mejorar el servicio se recogen visitas de página de forma anónima con Google Analytics, y los anuncios los ofrece Google AdSense. El texto que introduces nunca se envía.
+
+━━━━━━━━━━━━━━━━━━
+■ Recomendado para
+━━━━━━━━━━━━━━━━━━
+- Escritores, blogueros y estudiantes que quieren ver los hábitos de su propia prosa.
+- Quien sienta curiosidad por cómo "piensan" el texto predictivo y los modelos de lenguaje la siguiente palabra.
+- Quienes disfrutan del arte generativo, la visualización de datos y las experiencias interactivas tranquilas.
+- Docentes que buscan una forma vívida de mostrar cómo funciona la probabilidad de las palabras.
+- Aficionados a la literatura clásica que quieren ver un texto famoso desde un ángulo nuevo.
+- Cualquiera que quiera convertir su letra, discurso o diario favorito en una imagen digna de compartir.
