@@ -1020,6 +1020,10 @@ p {
   max-width: 36rem;
 }
 
+.shot-wide-last > :last-child {
+  grid-column: 1 / -1;
+}
+
 .shot-grid a {
   display: block;
   min-width: 0;

@@ -148,7 +148,8 @@ export function workPathId(work: Work) {
 }
 
 /** 4 screenshots → 2 cols; otherwise 3 per row. */
-export function resolveImageColumns(_work: Work, shotCount: number): 1 | 2 | 3 {
+export function resolveImageColumns(work: Work, shotCount: number): 1 | 2 | 3 {
+  if (work.data.wideLastShot && shotCount > 1) return 3;
   if (shotCount === 4) return 2;
   if (shotCount <= 1) return 1;
   return 3;
