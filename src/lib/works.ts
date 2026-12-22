@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { getCollection, type CollectionEntry } from 'astro:content';
@@ -49,6 +50,12 @@ function listShotFiles(dir: string): string[] {
     .sort();
 }
 
+/** Content-hash query so replaced files with the same name bypass CDN/browser caches. */
+function versioned(dir: string, file: string, url: string): string {
+  const hash = crypto.createHash('md5').update(fs.readFileSync(path.join(dir, file))).digest('hex').slice(0, 8);
+  return `${url}?v=${hash}`;
+}
+
 /**
  * Locale Play screenshots under public/works/{slug}/{lang}/,
  * or Keystatic arrays (screenshotsEn / Es / Zh / screenshots).
@@ -58,11 +65,11 @@ export function workScreenshots(work: Work, lang: Lang = 'ja') {
   const slug = workPathId(work);
   const listFrom = (locale: string) => {
     const dir = path.resolve('public/works', slug, locale);
-    return listShotFiles(dir).map((f) => `/works/${slug}/${locale}/${f}`);
+    return listShotFiles(dir).map((f) => versioned(dir, f, `/works/${slug}/${locale}/${f}`));
   };
   const rootList = () => {
     const dir = path.resolve('public/works', slug);
-    return listShotFiles(dir).map((f) => `/works/${slug}/${f}`);
+    return listShotFiles(dir).map((f) => versioned(dir, f, `/works/${slug}/${f}`));
   };
   const fromFrontmatter = (urls: string[] | undefined) =>
     (urls ?? []).map((src) => publicAsset(src, '/screenshots'));
