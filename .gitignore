@@ -25,3 +25,9 @@ pnpm-debug.log*
 
 # temporary Play listing drop folder for work imports
 _incoming/
+
+credentials.json
+client_secret*.json
+token.json
+analytics/.venv/
+analytics/report.csv
