@@ -1,0 +1,28 @@
+# Google Play listing (English)
+
+## Package ID
+com.harunaka726.functioncoloring
+
+## App name
+Function Coloring
+
+## Short description
+Paint the regions created by math curves and make your own graph art.
+(69 chars)
+
+## Full description
+Function Coloring turns math graphs into a canvas you can paint.
+
+What you can do
+• Add polynomials, lines, trig, circles, and more
+• Drag coefficients and watch curves change live
+• Paint regions formed by intersections
+• Pinch to zoom, drag to pan
+• Save, share, and re-edit in the in-app album
+
+Great for
+• Anyone who wants math to feel more intuitive
+• Turning graphs into colorful artwork
+• Creative breaks while studying
+
+Color your formulas and create one-of-a-kind graph art.

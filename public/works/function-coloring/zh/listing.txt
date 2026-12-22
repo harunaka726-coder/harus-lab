@@ -1,0 +1,28 @@
+# Google Play listing (中文)
+
+## Package ID
+com.harunaka726.functioncoloring
+
+## App name
+Function Coloring
+
+## Short description
+给数学曲线围成的区域上色，创作属于你的函数艺术。
+(24 chars)
+
+## Full description
+Function Coloring 把数学函数图像变成可以上色的画布。
+
+功能亮点
+• 添加多项式、一次函数、三角函数、圆等多种函数
+• 拖动系数，曲线实时变化
+• 为交点围成的区域上色
+• 双指缩放、拖动平移
+• 在应用内相册保存、分享与再编辑
+
+适合谁
+• 想更直观感受数学的人
+• 想把图像变成彩色艺术的人
+• 学习间隙想轻松练图形感觉的人
+
+给公式上色，创作独一无二的函数作品。

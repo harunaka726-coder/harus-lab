@@ -1,0 +1,28 @@
+# Google Play listing (Español)
+
+## Package ID
+com.harunaka726.functioncoloring
+
+## App name
+Function Coloring
+
+## Short description
+Pinta las regiones de las curvas matemáticas y crea tu propio arte gráfico.
+(75 chars)
+
+## Full description
+Function Coloring convierte los gráficos matemáticos en un lienzo para pintar.
+
+Qué puedes hacer
+• Añade polinomios, rectas, trigonométricas, círculos y más
+• Ajusta coeficientes y ve las curvas en tiempo real
+• Pinta las regiones formadas por las intersecciones
+• Pellizca para zoom, arrastra para mover
+• Guarda, comparte y reedita en el álbum de la app
+
+Ideal para
+• Quienes quieren sentir las matemáticas de forma intuitiva
+• Convertir gráficos en obras de color
+• Pausas creativas mientras estudias
+
+Colorea tus fórmulas y crea un arte gráfico único.

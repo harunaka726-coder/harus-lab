@@ -17,6 +17,7 @@ export const brandMarkBySlug: Record<string, string> = {
   wordforest: '#BE584B',
   suddenlyyou: '#000000',
   jichitaishuffle: '#E8D08F',
+  hitokore: '#D8C8FC',
   logroom: '#738365',
   'goo-choki-paa': '#8E8A86',
   henohenomoheji: '#18120E',
