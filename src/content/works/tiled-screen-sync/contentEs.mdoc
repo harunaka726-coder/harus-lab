@@ -1,0 +1,54 @@
+■ ¿Qué es TiledScreen Sync?
+TiledScreen Sync convierte los móviles que ya tienes en una gran pantalla única. Un vídeo se divide en tantas partes como dispositivos haya, y cada móvil muestra solo su parte. La reproducción empieza en el mismo instante y se mantiene alineada, así que los móviles colocados uno junto a otro parecen realmente una sola imagen continua.
+
+No hay nada que instalar ni cuenta que crear. Ábrelo en el navegador, crea una sala y comparte el código de invitación. En casa de un amigo, en un stand de un evento o en cuanto se te ocurra, tendrás una pantalla múltiple en un minuto.
+
+■ Tres pasos
+1. Toca "+" en la pantalla de inicio para crear una sala (el anfitrión). Se genera un código de invitación de seis caracteres.
+2. Los demás móviles (clientes) abren el enlace de invitación, o escriben el código en la pantalla de inicio, y se unen. No hace falta estar en la misma red Wi-Fi; basta con tener conexión a internet.
+3. Elige una disposición, elige un vídeo y pulsa reproducir. Todos los dispositivos empiezan en el mismo instante.
+
+El anfitrión puede ser un PC o un móvil. Las disposiciones están pensadas para 2 a 4 móviles, y también hay filas más largas.
+
+■ Características principales
+・Elige la disposición
+  Cuadrícula 2×2 (horizontal o vertical), dos apilados, dos lado a lado, y filas o columnas de tres o cuatro. Un diagrama indica a cada dispositivo su sitio, por ejemplo "arriba a la derecha de la cuadrícula". Los clientes también pueden tocar un recuadro libre para elegir su posición.
+・Sin posiciones duplicadas
+  No se puede elegir un recuadro ya ocupado. El anfitrión puede intercambiar dispositivos o ponerlos en espera en cualquier momento.
+・Invitaciones sencillas
+  Únete con un código de seis caracteres o con un enlace compartido. Una vez conectados, puedes cambiar el vídeo o la disposición sin volver a invitar a nadie.
+・Cómo funciona la sincronización
+  Cada dispositivo mide periódicamente la diferencia de reloj con el servidor y empieza a reproducir en un instante programado. Durante la reproducción se detecta y corrige la deriva de forma continua. El panel de ajustes muestra la deriva actual en milisegundos; normalmente son unas pocas decenas de milisegundos o menos.
+・Vídeos de muestra incluidos
+  Peces dorados, fuegos artificiales y la vista desde un tren, para probarlo de inmediato.
+・Usa tu propio vídeo
+  Sube tu propio MP4, WebM o MOV (hasta 95 MB). Los vídeos subidos se eliminan automáticamente al cerrar la sala. También hay un modo de "archivo local" que mantiene el archivo en tu propio dispositivo sin compartirlo.
+・Carga robusta
+  Los vídeos se reproducen en streaming y quedan listos en cuanto hay suficiente búfer. Si un dispositivo no puede cargar el vídeo (conexión lenta, formato no compatible), solo ese dispositivo cambia a una animación Canvas sincronizada (reloj y bolas) y los demás siguen reproduciendo.
+・Ajuste fino
+  El zoom y la corrección de posición por dispositivo compensan los marcos y los distintos tamaños de pantalla. Si cambias la disposición durante la reproducción, se mantienen la posición y el estado.
+・Añadir a la pantalla de inicio (PWA)
+  Úsalo a pantalla completa, sin barra de direcciones. Disponible en español, inglés, japonés y chino, con detección automática del idioma del dispositivo.
+
+■ Ideas de uso
+・Ver un vídeo o una presentación de fotos en una pantalla más grande hecha con los móviles de tus amigos
+・Montar un videowall rápido para una tienda o un evento con los dispositivos que ya tienes
+・Experimentos, demostraciones y aprendizaje sobre reproducción sincronizada
+・Colocar un acuario o unos fuegos artificiales como decoración viva
+
+■ Consejos
+・Iguala el brillo de los móviles y colócalos borde con borde para que la imagen se vea más continua.
+・El botón de pantalla completa, o un doble toque en la pantalla, oculta los controles (Safari en iPhone no tiene pantalla completa; usa el icono del ojo para ocultar la interfaz).
+・Si la reproducción no empieza, toca la pantalla una vez (reglas de reproducción automática del navegador).
+
+■ Privacidad y precio
+・Gratis. Sin registro ni compras.
+・No se pide nombre ni correo electrónico. Los datos de la sala y las subidas temporales se eliminan automáticamente cuando termina la sala.
+・Se usa Google Analytics (mediante Google Tag Manager) para entender cómo se usa el sitio. Consulta la política de privacidad para más detalles.
+  https://harunaka726-coder.github.io/tiledscreen-sync-privacy/
+
+■ Notas técnicas
+Funciona con Cloudflare Workers, Durable Objects y R2. Las salas se sincronizan por WebSocket y los vídeos se sirven con peticiones por rango desde el mismo dominio. No se usan API de pago de terceros.
+
+Creado por Haru Nakajima (Haru's Lab)
+https://harunakajima.com/

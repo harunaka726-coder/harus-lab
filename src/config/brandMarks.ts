@@ -18,6 +18,7 @@ export const brandMarkBySlug: Record<string, string> = {
   suddenlyyou: '#000000',
   jichitaishuffle: '#E8D08F',
   hitokore: '#D8C8FC',
+  'tiled-screen-sync': '#2B5B84',
   logroom: '#738365',
   'goo-choki-paa': '#8E8A86',
   henohenomoheji: '#18120E',
